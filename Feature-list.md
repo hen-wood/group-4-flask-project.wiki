@@ -21,13 +21,12 @@
 * Utilize web sockets to display new comments and direct messages in real time
 
 ## Channel Comments
-* Create/Read/Update/Delete Comments
+* Create/Read/Delete Comments
 
 ## Direct Messaging via private servers
-* Create direct message
-* Read direct message
-* Delete direct message
+* Create/Read/Delete direct messages
 
 ## Bonus: Channel Comment likes Create/Read/Delete
 ## Bonus: Direct Messages likes Create/Read/Delete
+## Bonus: Implement ability to edit comments/direct messages
 
