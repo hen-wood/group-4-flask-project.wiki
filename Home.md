@@ -1,4 +1,4 @@
 Welcome to the group-4-flask-project wiki!
 
-## [Feature list](https://github.com/hen-wood/group-4-flask-project/wiki/Feature-list)
-## [DataBase Schema](https://github.com/hen-wood/group-4-flask-project/wiki/Database-schema-image)
+###  [Feature list](https://github.com/hen-wood/group-4-flask-project/wiki/Feature-list)
+###  [DataBase Schema](https://github.com/hen-wood/group-4-flask-project/wiki/Database-schema-image)
