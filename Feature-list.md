@@ -18,13 +18,16 @@
 * Delete Channel
 
 ## Live Chat
-* Create Live Chat
-* Read Live Chat
-* Delete Live Chat
+* Utilize web sockets to display new comments and direct messages live
+
+## Channel Comments
+* Create/Read/Update/Delete Comments
 
 ## Direct Messaging via private servers
 * Create direct message
 * Read direct message
 * Delete direct message
 
+## Bonus: Channel Comment likes Create/Read/Delete
+## Bonus: Direct Messages likes Create/Read/Delete
 
