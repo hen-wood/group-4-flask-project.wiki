@@ -7,11 +7,13 @@
 
 ## Servers
 * Create Server
+* Read  Server
 * Update Server
 * Delete Server
 
 ## Channels
 * Create Channel
+* Read  Server
 * Update Channel
 * Delete Channel
 
