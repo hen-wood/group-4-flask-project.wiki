@@ -18,7 +18,7 @@
 * Delete Channel
 
 ## Live Chat
-* Utilize web sockets to display new comments and direct messages live
+* Utilize web sockets to display new comments and direct messages in real time
 
 ## Channel Comments
 * Create/Read/Update/Delete Comments
