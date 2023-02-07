@@ -13,16 +13,18 @@
 
 ## Channels
 * Create Channel
-* Read  Server
+* Read  Channel
 * Update Channel
 * Delete Channel
 
 ## Live Chat
 * Create Live Chat
+* Read Live Chat
 * Delete Live Chat
 
 ## Direct Messaging via private servers
 * Create direct message
+* Read direct message
 * Delete direct message
 
 
