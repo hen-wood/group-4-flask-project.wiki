@@ -26,7 +26,8 @@
 ## Direct Messaging via private servers
 * Create/Read/Delete direct messages
 
-## Bonus: Channel Comment likes Create/Read/Delete
-## Bonus: Direct Messages likes Create/Read/Delete
-## Bonus: Implement ability to edit comments/direct messages
+## Bonus: 
+* Channel Comment likes Create/Read/Delete
+* Direct Messages likes Create/Read/Delete
+* Implement ability to edit comments/direct messages
 
