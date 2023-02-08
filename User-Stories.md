@@ -36,15 +36,16 @@
     * I can log out of my account and be redirected to the login page.
       * So that I can easily log out to keep my information secure.
 
-## Server
+## Servers
 
-### Create Server
+### Creating Servers
 
 * As a logged in user, I want to be able to create new Server.
   * When I'm on the `/new-server` page:
     * I can write the server name. 
     * I can upload an icon/image for the server (bonus)
-    * I am the moderator of the server I create
+    * I am the moderator of the server I create by default
+    * A "General" channel is created by default
     * Process/form done via modal
 
 
@@ -66,3 +67,20 @@
 ### Deleting Server
 
 * As a logged in user, I want to be able to delete my Server by clicking a Delete button on the `/server/:serverId/edit` page.
+
+## Channels
+
+### Viewing Channels
+* As a logged in user with a membership to a server, I want to be able to view all of a channels comments/posts
+
+### Creating Channels
+* As a moderator/owner of a channel, I want to be able to create a channel by clicking a "+" button in the channel section
+  * When I am using the create-channel modal:
+    * I can name the channel anything between 1-100 characters
+    * The form will allow me to enter as many characters as I want, but the name will be cut off at 100 characters
+
+### Updating Channels
+* As a moderator/owner of a channel, I want to be able to update a channel by clicking a cog wheel button in the channel section
+  * When I am using the edit channel modal:
+    * I can change the name of the channel to anything I want between 1-100 characters
+    * The form will allow me to enter as many characters as I want, but the name will be cut off at 100 characters
