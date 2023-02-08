@@ -27,6 +27,7 @@
 * Create/Read/Delete direct messages
 
 ## Bonus: 
+* Implement Amazon S3 for uploading image files for direct messages, comments and user/server profile pictures
 * Channel Comment likes Create/Read/Delete
 * Direct Messages likes Create/Read/Delete
 * Implement ability to edit comments/direct messages
