@@ -101,8 +101,7 @@ appears when hovering over one of the memberships listed on the right side of th
 
 * As a moderator/owner of a channel, I want to be able to create a channel by clicking a "+" button in the channel section
   * When I am using the create-channel modal:
-    * I can name the channel anything between 1-100 characters
-    * The form will allow me to enter as many characters as I want, but the name will be cut off at 100 characters
+    * I can name the channel anything between 1-100 characters. Limited at form level
 
 ### Updating Channels
 
