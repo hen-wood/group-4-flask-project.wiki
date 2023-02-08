@@ -42,7 +42,7 @@
 ### Creating Servers
 
 * As a logged in user, I want to be able to create new Server when I click a green "+" button on the left side of the screen.
-  * When I'm on the `/new-server` page:
+  * When I'm on the new server modal/form:
     * I can write the server name. 
     * I can upload an icon/image for the server (bonus)
     * I am the moderator of the server I create by default, and a membership to the new server is created for me automatically
