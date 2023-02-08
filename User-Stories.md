@@ -25,7 +25,7 @@
 ### Demo User
 
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
-  * When I'm on either the `/signup` or `/login` pages:
+  * When I'm on either the `/register` or `/login` pages:
     * I can click on a Demo User button to log me in and allow me access as a normal user.
       * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
@@ -43,7 +43,8 @@
 * As a logged in user, I want to be able to create new Server.
   * When I'm on the `/new-server` page:
     * I can write the server name. 
-    * I can upload an image for the server
+    * I can upload an icon/image for the server (bonus)
+    * I am the moderator of the server I create
     * Process/form done via modal
 
 
@@ -51,14 +52,17 @@
 
 * As a logged in user, I want to be able to view a Server that I have a membership with.
   * When I'm on the `/channels/:serverId/:channelId` page:
-    * I can view the Channels of the server, defaulting to the (maybe) oldest one.
-      * So that I can read the description and subscribe the server.
+    * I can view the Channels of the server, defaulting to the oldest one.
+      * So that I can post new comments on the server's channels.
 
 ### Updating Servers
 
 * As a logged in user, I want to be able to edit my Server by clicking an Edit button.
+  * When I am on the `/server/:serverId/edit` page:
+    * I can change the server name
+    * I can change the server icon/image (bonus)
 
 
 ### Deleting Server
 
-* As a logged in user, I want to be able to delete my Server by clicking a Delete button associated with the Server.
+* As a logged in user, I want to be able to delete my Server by clicking a Delete button on the `/server/:serverId/edit` page.
