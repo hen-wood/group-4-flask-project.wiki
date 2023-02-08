@@ -36,6 +36,7 @@
     * I can log out of my account and be redirected to the login page.
       * So that I can easily log out to keep my information secure.
 
+
 ## Servers
 
 ### Creating Servers
@@ -67,6 +68,7 @@
 ### Deleting Server
 
 * As a logged in user, I want to be able to delete my Server by clicking a Delete button on the `/server/:serverId/edit` page.
+
 
 ## Server memberships
 
@@ -115,10 +117,10 @@ appears when hovering over one of the memberships listed on the right side of th
   * When I am using the edit channel modal:
     * I can delete the channel
 
-## Live Comments/Direct Messages
+## Live Comments and Direct Messages
 
-### Viewing Comments/Direct Messages
-* As a logged in user, I want to be able to see new comments and direct messages appear in real time 
+### Viewing Comments and Direct Messages
+* As a logged in user, I want to be able to see new channel comments and direct messages appear in real time 
 
 
 ## Channel Comments
@@ -138,6 +140,7 @@ bottom of the Channel display area
 hover the mouse over a comment
 * As an owner/moderator of a server, I want to be able to delete any comments that exist in my server.
 
+
 ## Direct Threads
 
 ### Creating Direct Threads
@@ -154,6 +157,7 @@ after clicking a button on the top left area above the list of my associated ser
 * When viewing the list of threads, I want to be able to click on any of them and be redirected to that thread.
 * At the top of the screen, it should say the name of the other user associated with the thread
 * In the center of the screen it should show all of our messages
+
 
 ## Direct Messages
 
