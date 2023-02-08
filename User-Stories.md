@@ -3,8 +3,8 @@
 ### Sign Up
 
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-  * When I'm on the `/signup` page:
-    * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
+  * When I'm on the `/register` page:
+    * I would like to be able to enter my email, username, date of birth and preferred password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the sign-up form.
       * So that I can seamlessly access the site's functionality
   * When I enter invalid data on the sign-up form:
@@ -16,9 +16,9 @@
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
   * When I'm on the `/login` page:
     * I would like to be able to enter my email and password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the lob-up form.
+    * I would like the website to log me in upon successful completion of the log-in form.
       * So that I can seamlessly access the site's functionality
-  * When I enter invalid data on the log-up form:
+  * When I enter invalid data on the log-in form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
       * So that I can try again without needing to refill forms I entered valid data into.
 
@@ -33,7 +33,7 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * I can log out of my account and be redirected to the login page.
       * So that I can easily log out to keep my information secure.
 
 ## Server
@@ -42,13 +42,16 @@
 
 * As a logged in user, I want to be able to create new Server.
   * When I'm on the `/new-server` page:
-    * I can write description of the server.
+    * I can write the server name. 
+    * I can upload an image for the server
+    * Process/form done via modal
+
 
 ### Viewing Servers
 
-* As a logged in _or_ logged out user, I want to be able to view a Servers.
-  * When I'm on the `/` page:
-    * I can view the Channels of the server.
+* As a logged in user, I want to be able to view a Server that I have a membership with.
+  * When I'm on the `/channels/:serverId/:channelId` page:
+    * I can view the Channels of the server, defaulting to the (maybe) oldest one.
       * So that I can read the description and subscribe the server.
 
 ### Updating Servers
