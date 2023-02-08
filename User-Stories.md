@@ -127,7 +127,7 @@ appears when hovering over one of the memberships listed on the right side of th
 ### Creating Comments
 
 * As a logged in user, who is a member of a server, I want to be able to create comments in a channel from a text box at the
-bottom of the Channel display area
+bottom of the Channel display area. If the comment is from today, date should say "Today", if it's from yesterday, it should say "Yesterday". Anything else should just be the day month year. All comments include time.
 
 ### Updating Comments
 
