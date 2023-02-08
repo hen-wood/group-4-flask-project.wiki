@@ -24,6 +24,7 @@
 * Create/Read/Delete Comments
 
 ## Direct Messaging via private servers
+* Create/Read/Delete direct message threads
 * Create/Read/Delete direct messages
 
 ## Bonus: 
