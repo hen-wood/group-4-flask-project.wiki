@@ -1,1 +1,1 @@
-![Discord (1)](https://user-images.githubusercontent.com/82678150/217378444-bf58d104-dad0-4154-9cbe-f6ef3e2aff6f.png)
+![Discord (3)](https://user-images.githubusercontent.com/104668677/217655375-54e4616a-d935-4665-9a82-0ee9743c9724.png)
