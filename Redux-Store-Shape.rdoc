@@ -26,36 +26,36 @@ Store = {
       channelId :{
           channelName,
           serverId
-   },
-},
+       },
+  },
   Channel: {
       channelId,
       serverId,
       name,
       description
-},
+  },
   ChannelComments: {
       channelId: {
           channelCommentsId
       },
-}
+  }
   ChannelComment: {
       channelCommentId: 
       userId,
       channelId,
       content
-    },
+   },
   DirectChannel: {
       directChannelId : {
           userOneName,
           userTwoName
        },
-},
+  },
   DirectComment: {
       directCommentId: {
           userId,
           directChannelId,
           content
       },
-    },
+  },
 };
