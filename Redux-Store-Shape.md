@@ -7,11 +7,13 @@ Store = {
       username,
       email
     },
+<br />
   Servers: {
       serverId: {
           serverName
       },
 },
+<br />
   Server: {
       serverId,
       name,
@@ -22,38 +24,41 @@ Store = {
           userId
       },
     },
+<br />
   Channels: {
       channelId :{
           channelName,
           serverId
    },
-
 },
+<br />
   Channel: {
       channelId,
       serverId,
       name,
       description
 },
-
+<br />
   ChannelComments: {
       channelId: {
           channelCommentsId
       },
 }
+<br />
   ChannelComment: {
       channelCommentId: 
       userId,
       channelId,
       content
     },
-
+<br />
   DirectChannel: {
       directChannelId : {
           userOneName,
           userTwoName
        },
 },
+<br />
   DirectComment: {
       directCommentId: {
           userId,
@@ -61,5 +66,5 @@ Store = {
           content
       },
     },
-
+<br />
 };
