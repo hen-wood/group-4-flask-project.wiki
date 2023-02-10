@@ -40,10 +40,11 @@ Store = {
       },
   }
   ChannelComment: {
-      channelCommentId: 
+      channelCommentId: {
       userId,
       channelId,
       content
+      },
    },
   DirectChannel: {
       directChannelId : {
